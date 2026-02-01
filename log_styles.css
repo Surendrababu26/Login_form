@@ -1,0 +1,157 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    min-height: 100vh;
+    background: url('bg1.jpeg') no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+header{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top:0;
+    left:0;
+    z-index: 99;
+    width: 100%;
+    padding: 20px 100px;
+}
+.Logo{
+    font-size: 1.5 rem;
+    color:white;
+}
+.navigation a{
+    position: relative;
+    font-size:1.1rem;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 40px;
+   
+}
+.navigation a::after{
+    content: '';
+    position: absolute;
+    width:100%;
+    left: 0;
+    height: 3px;
+    background-color: orange;
+    border-radius: 5px;
+    bottom:-6px;
+    transform: scale(0);
+    transition: transform .5s;
+}
+.navigation a:hover::after{
+    transform: scale(1);
+
+}
+
+
+.navigation .btn-login-popup{
+    width: 130px;
+    height: 50px;
+    border: 2px solid white;
+    background: transparent;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color:white;
+    font-weight: 400;
+    margin-left: 40px;
+}
+.navigation .btn-login-popup:hover{
+    color: orange;
+    background-color: white;
+    font:1.1 rem
+}
+.wrapper{
+    position: relative;
+    width: 400px;
+    height: 500px;
+    background: #ffffff33;
+    border:2px solid orangered ;
+    backdrop-filter: blur(6px);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.wrapper.form-box {
+    width: 100%;
+    padding: 40px;
+}
+.form-box h2{
+    font-size: 2rem;
+    color: orangered;
+    text-align: center;
+}
+.input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    border-bottom:2px solid orangered ;
+    margin:30px 0;
+}
+.input-box input:focus~label,
+.input-box input:valid~label{
+    top: -3px;
+}
+.input-box label{
+    position: absolute;
+    top:50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font: size 1rem;
+    font-weight: 500;;
+    pointer-events: none;
+    transform: .5s;
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    color: white;
+    font-weight: 300;
+    padding: 0 35px 0 5px;;
+}
+.wrapper .remember-forgot[input=checkbox]{
+
+    margin-left: 40px;
+
+}
+.wrapper .remember-forgot a{
+    margin-left:90px;
+
+}
+.wrapper .btn{
+    width:250px;
+    height:40px;
+    margin-left:30px;
+    margin-top:20px;
+    background-color: orangered;
+    color:white;
+    border-radius: hidden;
+}
+.wrapper .btn:hover{
+    cursor:pointer;
+    background-color:green;
+}
+.wrapper .login-register{
+    margin-left:50px;
+    margin-top:20px;
+
+}
